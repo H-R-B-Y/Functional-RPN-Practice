@@ -22,7 +22,11 @@ Want the harsh reality? You're cosplaying functional programming. But that's oka
 
 And for my first time writing 'functional' code I would say that this is a fair evaluation. 
 
-## Attempt 3: (TODO) Pure Monadic Expression using the bind method and callable classes
+## Attempt 3: Pure Monadic Expression using the bind method and callable classes (failed)
 
-The next step will be to make this purely functional with monadic expressions to hopefully see
-the power of pure monads, though at this point it looks like this might not have been the best project to practice with.
+I was not able to do a pure pure monadic expression implementation, but i got quite close, all mutations are kept to a minimum and contained within a single functions scope, theres probably ways I could have kept it clean, but to be honest I think from a learning perspective this is as far as I will push it this time. 
+
+I am realising the cost of purity is boilerplate, creating functions and structures that contain just a single step of the process just to be collapsed back into another struct and so on and so forth. Its a cool idea for sure, and one day I would like to try a pure functional language or atleast a language that supports functional features better than c++98.
+
+
+

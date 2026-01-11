@@ -6,7 +6,7 @@
 /*   By: hbreeze <hbreeze@student.42london.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/08 12:44:05 by hbreeze           #+#    #+#             */
-/*   Updated: 2026/01/09 14:19:28 by hbreeze          ###   ########.fr       */
+/*   Updated: 2026/01/11 14:23:48 by hbreeze          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -91,6 +91,16 @@ struct Result
 				? Result<result_type>::fail(this->error_code, this->error_str)
 				: Result<result_type>::fail(this->error_code));
 		return Result<result_type>::ok(func(this->value));
+	}
+
+	template<typename result_type>
+	Result<result_type> bind(Result<result_type> (*func)(const T&)) const
+	{
+		if (this->state == ERROR)
+			return (this->has_str
+					? Result<result_type>::fail(this->error_code, this->error_str)
+					: Result<result_type>::fail(this->error_code));
+		return func(this->value);
 	}
 
 	bool	operator==(const enum e_result_state st) const
