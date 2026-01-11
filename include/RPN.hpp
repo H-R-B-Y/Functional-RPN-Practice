@@ -6,7 +6,7 @@
 /*   By: hbreeze <hbreeze@student.42london.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/09 13:26:12 by hbreeze           #+#    #+#             */
-/*   Updated: 2026/01/10 20:34:44 by hbreeze          ###   ########.fr       */
+/*   Updated: 2026/01/11 15:03:24 by hbreeze          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,36 +15,6 @@
 #include <Result.hpp>
 #include <iostream>
 #include <sstream>
-
-/*
-You must create a program with these constraints:
-• The program name is RPN.
-• Your program must take an inverted Polish mathematical expression as an argu-
-ment.
-• The numbers used in this operation and passed as arguments will always be less
-than 10. The calculation itself but also the result do not take into account this rule.
-• Your program must process this expression and output the correct result on the
-standard output.
-• If an error occurs during the execution of the program an error message should be
-displayed on the standard error.
-• Your program must be able to handle operations with these tokens: "+ - / *".
-You must use at least one container in your code to validate this
-exercise.
-11
-C++ - Module 09 STL
-You don’t need to handle brackets or decimal numbers.
-Here is an example of standard usage:
-$> ./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"
-42
-$> ./RPN "7 7 * 7 -"
-42
-$> ./RPN "1 2 * 2 / 2 * 2 4 - +"
-0
-$> ./RPN "(1 + 1)"
-Error
-$>
-W
-*/
 
 
 template <typename T>

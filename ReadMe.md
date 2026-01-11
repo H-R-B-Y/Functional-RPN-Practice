@@ -5,6 +5,7 @@ I feel like reverse polish notation calculator is a good project to play around 
 
 ## Attempt 1: Monadic return types
 
+no comment, this was just getting used to the Result typing.
 
 ## Attempt 2: Pure Functional (failure)
 
@@ -22,7 +23,7 @@ Want the harsh reality? You're cosplaying functional programming. But that's oka
 
 And for my first time writing 'functional' code I would say that this is a fair evaluation. 
 
-## Attempt 3: Pure Monadic Expression using the bind method and callable classes (failed)
+## Attempt 3: Pure Monadic Expression using the bind method and callable classes (failure)
 
 I was not able to do a pure pure monadic expression implementation, but i got quite close, all mutations are kept to a minimum and contained within a single functions scope, theres probably ways I could have kept it clean, but to be honest I think from a learning perspective this is as far as I will push it this time. 
 
